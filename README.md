@@ -23,9 +23,6 @@ Some parts of the code are specific to the City of Amsterdam, in particular the 
 
 ### 1. Clone the code
 
-```bash
-git clone git@github.com:Computer-Vision-Team-Amsterdam/Aerial-Image-Detection.git
-```
 
 ### 2. Install UV
 We use UV as package manager, which can be installed using any method mentioned on [the UV webpage](https://docs.astral.sh/uv/getting-started/installation/).
